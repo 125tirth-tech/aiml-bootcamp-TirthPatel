@@ -1,21 +1,34 @@
-# Day 1 Python Refresher
+## Task 04 - FizzBuzz Variants
 
-This workspace contains my CodeTrade AI/ML Day 1 setup and Python practice.
+Implemented:
+- Welcome script using hello.py
+- Classic FizzBuzz (1-100)
+- FizzBuzzBazz (1-100)
+- Readable if/elif implementation
+- Compact list comprehension implementation
 
-## Environment
+### Comparison
 
-- Python: 3.11 or newer
-- Environment manager: uv
-- Environment: `.venv`
+The if/elif implementation is easier to understand,
+debug and maintain.
 
-## Files
+The comprehension implementation is shorter but
+can become harder to understand when logic grows.
 
-- `hello.py` - welcome script
-- `fizzbuzz.py` - readable and comprehension implementations
-- `python_practice.py` - string, list, statistics, and error-handling functions
-- `test_day1.py` - focused checks for the practice work
+I prefer the readable implementation for long-term
+maintenance.
 
-## Maintainability
+## Task 05 - String and List Manipulation
 
-I would maintain the readable `if`/`elif` FizzBuzz implementation. It is easier to
-understand, debug, and extend than compact comprehension logic.
+Implemented in `string_list.py` (tested in `test_string_list.py`):
+- `reverse_words(sentence)` — reverses a sentence word-by-word
+- `word_count(sentence)` — counts word occurrences in a `dict` (case-insensitive)
+- `even_double(nums)` — filters even numbers and doubles them with a list comprehension
+- `unique_sorted(items)` — deduplicates with `set` and returns a sorted list
+- `is_palindrome(word)` — checks palindromes case-insensitively with slicing
+
+### Key Takeaways
+
+- `word[::-1]` uses extended slicing (`[start:stop:step]`) with step `-1` to walk backwards from the end to the start, producing a reversed copy.
+- A `dict` maps each word directly to its count via hash lookup (`O(1)` average) instead of linear searching (`O(n)`) in a list.
+- A `set` is ideal when duplicates and order don't matter: deduplication, `O(1)` membership tests, and set math (`&`, `|`, `-`).
